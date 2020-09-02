@@ -1,0 +1,9 @@
+Welcome to the DeepPhenotypingHPO wiki!
+
+We will go into more detail through the workflow of our project.
+
+## Preprocessing
+### 1. Typocorrection
+We built our own typo correction algorithm: spellCheckerHPO.p
+### 2. Expanding Acronyms
+The acronyms were expanded with respect to the following dictionary: https://www.tabers.com/tabersonline/view/Tabers-Dictionary/767492/all/Medical_Abbreviations

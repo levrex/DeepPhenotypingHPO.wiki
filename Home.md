@@ -5,9 +5,11 @@ We will go into more detail through the workflow of our project. We mostly make 
 # HPO extraction
 
 ## Preprocessing
-### 1. Typocorrection
+### 1. Remove HTML artefacts
+We remove html tags to get the raw text of a case study.
+### 2. Typocorrection
 We built our own typo correction algorithm: spellCheckerHPO.p
-### 2. Expanding Acronyms
+### 3. Expanding Acronyms
 The acronyms were expanded with respect to the following dictionary: https://www.tabers.com/tabersonline/view/Tabers-Dictionary/767492/all/Medical_Abbreviations
 
 ## Training

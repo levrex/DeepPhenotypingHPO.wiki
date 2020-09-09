@@ -11,6 +11,10 @@ We remove html tags to get the raw text of a case study.
 We built our own typo correction algorithm: spellCheckerHPO.p
 ### 3. Expanding Acronyms
 The acronyms were expanded with respect to the following dictionary: https://www.tabers.com/tabersonline/view/Tabers-Dictionary/767492/all/Medical_Abbreviations
+### 4. Lemmatization
+Lemmatization digest words with different inflections to the root form 
+### 5. Recognize Synonyms
+HPO provides a synonym list however this list is incomplete. Certain tools like ClinPhen also have their own synonym database
 
 ## Training
 The HPO extraction tools are trained on the Bio-LARK data set, available from http://www.bio-lark.org/hpo_res.html (Accessed August 2020)

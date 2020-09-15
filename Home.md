@@ -34,5 +34,5 @@ Calculate the clinical similarity / distance based on the boolean vectors (doesn
 **Jaccard**  
 
 ### Semantic Similarity
-Calculate clinical similarity while taking semantic similarity into account (requires the HPO DAG). Example metrics: 
+Calculate clinical similarity while taking semantic similarity into account (requires the HPO DAG). Example metrics:  
 **HRSS**

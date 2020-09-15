@@ -8,7 +8,7 @@ We will go into more detail through the workflow of our project. We mostly make 
 #### 1. Remove HTML artefacts
 We remove html tags to get the raw text of a case study.
 #### 2. Remove special characters
-Special characters & accents are removed to facilitate the NLP processing with the function _removeAccent_
+Special characters & accents are removed to facilitate the NLP processing with the function _removeAccent()_
 #### 3. Typocorrection
 We built our own typo correction algorithm: spellCheckerHPO.p
 #### 4. Expanding Acronyms

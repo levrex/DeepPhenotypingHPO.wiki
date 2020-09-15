@@ -21,13 +21,14 @@ We will go into more detail through the workflow of our project. We mostly make 
 The HPO extraction tools are trained on the Bio-LARK data set, available from http://www.bio-lark.org/hpo_res.html (Accessed August 2020)
 
 ## Validation
-The HPO extraction tools are compared and validated on the ACTG1 & ACTB case study collection
-
-# Deep Phenotyping - Clustering Approach
+The HPO extraction tools are compared and validated on the ACTG1 & ACTB case study collection  
+  
+ _
+# Deep Phenotyping - Clustering Approach  
 
 ## Calculating Clinical Similarity
 ### Plain Binary comparison
-Calculate the clinical similarity / distance based on the boolean vectors (doesn't require the structure of the HPO DAG). Example metrics: 
+Calculate the clinical similarity / distance based on the boolean vectors (doesn't require the structure of the HPO DAG). Example metrics:  
 **Hamming**  
 **Dice**  
 **Jaccard**  

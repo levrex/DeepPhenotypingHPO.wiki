@@ -1,6 +1,6 @@
 Welcome to the DeepPhenotypingHPO wiki!
 
-We will go into more detail through the workflow of our project. We mostly make use of open source data.
+We will go into more detail and show the workflow of our project. We make use of open source data and tools as much as possible
 
 # HPO extraction
 

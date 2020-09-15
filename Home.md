@@ -17,6 +17,9 @@ We will go into more detail through the workflow of our project. We mostly make 
 
 **6. Recognize Synonyms** HPO provides a synonym list however this list is incomplete. Certain tools like ClinPhen also have their own synonym database  
 
+### Infer phenotypes
+**Recognize phenotype in columns** Recognize boolean columns, and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes')
+
 ## Training
 The HPO extraction tools are trained on the Bio-LARK data set, available from http://www.bio-lark.org/hpo_res.html (Accessed August 2020)
 

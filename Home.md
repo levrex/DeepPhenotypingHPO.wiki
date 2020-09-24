@@ -7,7 +7,7 @@ Next Generation Sequencing has lead to a rapid expansion of the human genetic pa
 Deep Phenotyping is a comprehensive analysis based on the principle that clinical similarities are indicative of a shared underlying pathopysiology. This technique allows researchers to extrapolate pathophysiological insights from well-known diseases to rare disorders, rendering  increased insight in underlying pathophysiology of rare disorders. However, there is no consensus on the best deep phenotyping strategy yet.
 
 ## Why build an HPO extraction tool?
-One major advantage of Deep Phenotyping is that it utilizes information that is already available: phenotypes. These phenotypic descriptions can be extracted from case studies, to combat the data scarcity. Hence, we build a HPO-extraction tool to facilitate deep phenotyping studies.
+One major advantage of Deep Phenotyping is that it utilizes information that is already available: phenotypes. To combat the data scarcity, these phenotypic descriptions can directly be extracted from case studies. Hence, we build a HPO-extraction tool to facilitate deep phenotyping studies.
 
 ## Literature
 The hypothesis that similarities in phenotypes suggest a shared pathophysiology was explored in a paper by Haijes et al. in 2020.

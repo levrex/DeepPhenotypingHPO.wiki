@@ -5,7 +5,9 @@
 
 **3. Typocorrection** We built our own typo correction algorithm: spellCheckerHPO.p  
 
-**4. Expanding Acronyms** The acronyms were expanded with respect to the following dictionary: https://www.tabers.com/tabersonline/view/Tabers-Dictionary/767492/all/Medical_Abbreviations  
+**4. Expanding Acronyms** There are multiple ways to expand the acronyms. 
+1. Utilize general list of acronyms: https://www.tabers.com/tabersonline/view/Tabers-Dictionary/767492/all/Medical_Abbreviations  
+2. Automatically identify acronyms: a lot of the time acronyms are established within the text. The function _find_acronyms()_ automatically builds a dictionary of acronyms. 
 
 **5. Lemmatization** Lemmatization digest words with different inflections to the root form  
 

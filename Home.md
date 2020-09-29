@@ -1,7 +1,7 @@
 Welcome to the DeepPhenotypingHPO wiki!
 
 ## Project Summary
-Next Generation Sequencing has lead to a rapid expansion of the human genetic pathology 'atlas'. However, the rapidly increasing group of rare genetic disorders remain poorly understood as NGS techniques proves incapable of differentiating polymorphisms from clinically relevant variants. Clinical adoption of these findings now often require highly time-expensive in-vitro experiments. We argue that you could acquire novel insights by employing phenotypical data to infer the functional impact and overall clinical relevancy [1](https://doi.org/10.1016/j.tig.2019.08.006).
+Next Generation Sequencing has lead to a rapid expansion of the human genetic pathology 'atlas'. However, the rapidly increasing group of rare genetic disorders remain poorly understood as NGS techniques proves incapable of differentiating polymorphisms from clinically relevant variants. Clinical adoption of these findings now often require highly time-expensive in-vitro experiments. We argue that you could acquire novel insights by employing phenotypical data to infer the functional impact and overall clinical relevancy of these genetic variants [1](https://doi.org/10.1016/j.tig.2019.08.006).
 
 ## Deep Phenotyping
 Deep Phenotyping is a comprehensive analysis based on the principle that clinical similarities are indicative of a shared underlying pathopysiology. This technique allows researchers to extrapolate pathophysiological insights from well-known diseases to rare disorders, rendering  increased insight in underlying pathophysiology of rare disorders. However, there is no consensus on the best deep phenotyping strategy yet.

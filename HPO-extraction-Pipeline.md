@@ -1,5 +1,5 @@
 ## Preprocessing
-**1. Remove HTML artefacts** We remove html tags with _regex_cleaning()_ to get the raw text of a case study. Only the headers of the text (h1 to h6) are preserved. Custom div headers can be extracted from the text with _extract_custom_headers()_ 
+**1. Remove HTML artefacts** We remove html tags with _regex_cleaning()_ to get the raw text of a case study. Only the headers of the text (h1 to h6) are preserved. With _extract_custom_headers()_ the user can extract additional headers (custom div classes), which can also be preserved when supplied to _regex_cleaning()_.
 
 **2. Remove special characters** Special characters & accents are removed to facilitate the NLP processing with the function _removeAccent()_  
 

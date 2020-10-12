@@ -16,6 +16,10 @@
 ### Infer phenotypes
 **Recognize phenotype in columns** Recognize boolean columns, and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes')
 
+## Output
+![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)
+The figure above depicts the output after performing a case study extraction. The results of each step are saved seperately.
+
 ## Training
 The HPO extraction tools are trained on the Bio-LARK data set, available from http://www.bio-lark.org/hpo_res.html (Accessed August 2020)
 

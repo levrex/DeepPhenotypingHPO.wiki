@@ -1,4 +1,5 @@
-## Preprocessing
+## 1. Case study pipeline
+### 1.1 Preprocessing pipeline
 **1. Remove HTML artefacts** We remove html tags with _regex_cleaning()_ to get the raw text of a case study. Only the headers of the text (h1 to h6) are preserved. With _extract_custom_headers()_ the user can extract additional headers (custom div classes), which can also be preserved when supplied to _regex_cleaning()_.
 
 **2. Remove special characters** Special characters & accents are removed to facilitate the NLP processing with the function _removeAccent()_  
@@ -13,17 +14,20 @@
 
 **6. Recognize Synonyms** HPO provides a synonym list however this list is incomplete. Certain tools like ClinPhen also have their own synonym database  
 
-### Infer phenotypes
+### 1.2 Infer phenotypes
 **Recognize phenotype in columns** Recognize boolean columns, and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes')
 
-## Output
+### 1.3 Output
 ![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)
 The figure above depicts the output after performing a case study extraction. The results of each step are saved seperately.
 
-## Training
+## 2. HPO extraction model  
+We have compared several different HPO extraction models, namely: [Neural Concept Recognizer](https://github.com/ccmbioinfo/NeuralCR), [txt2hpo](https://pypi.org/project/txt2hpo/), [Clinphen](https://pypi.org/project/clinphen/) and [Scispacy](https://github.com/allenai/scispacy)
+
+### 2.1 Training data
 The HPO extraction tools are trained on the Bio-LARK data set, available from http://www.bio-lark.org/hpo_res.html (Accessed August 2020)
 
-## Validation
+### 2.2 Validation data
 The HPO extraction tools are compared and validated on the ACTG1 & ACTB case study collection  
   
  _

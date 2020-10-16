@@ -14,8 +14,23 @@
 
 **6. Recognize Synonyms** HPO provides a synonym list however this list is incomplete. Certain tools like ClinPhen also have their own synonym database  
 
-### 1.2 Infer phenotypes
-**Recognize phenotype in columns** Recognize boolean columns, and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes')
+***
+
+### 1.2 Screening pipeline
+
+#### 1.2.1 Main Text 
+**First screening:** Highlight the phenotypic rich regions 
+
+**Second screening:** Screen Main text for phenotypes - link every phenotype to the corresponding HPO-id, Confidence and Patient-Id
+
+#### 1.2.2 Tables
+**Binary column recognition:** Recognize phenotypes in columns and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes') 
+
+**Row screening:** Recognize phenotypes described in the rows 
+
+**Patient Identifier recognition:** Recognize the patient identifier column, to link the phenotypes to the correct patient 
+
+***
 
 ### 1.3 Output
 ![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)
@@ -29,5 +44,3 @@ The HPO extraction tools are trained on the Bio-LARK data set, available from ht
 
 ### 2.2 Validation data
 The HPO extraction tools are compared and validated on the ACTG1 & ACTB case study collection  
-  
- _

@@ -1,5 +1,13 @@
 ## 1. Case study pipeline
-### 1.1 Preprocessing pipeline
+
+### 1.1 Scrape Case Study
+**1. Provide Link** - User can provide a link to the article and employ the _scrapingCaseStudy()_ function
+
+**2. Provide HTML** - User can download webpage with CTRL+S (select option to only download the raw HTML) and supply it to the _scrapingCaseStudyHTML()_ function
+
+***
+
+### 1.2 Parse Case study (_parseCaseStudy()_)
 **1. Remove HTML artefacts** We remove html tags with _regex_cleaning()_ to get the raw text of a case study. Only the headers of the text (h1 to h6) are preserved. With _extract_custom_headers()_ the user can extract additional headers (custom div classes), which can also be preserved when supplied to _regex_cleaning()_.
 
 **2. Remove special characters** Special characters & accents are removed to facilitate the NLP processing with the function _removeAccent()_  
@@ -16,14 +24,14 @@
 
 ***
 
-### 1.2 Screening pipeline
+### 1.3 Screen Case Study
 
-#### 1.2.1 Main Text 
+#### 1.3.1 Main Text 
 **First screening:** Highlight the phenotypic rich regions 
 
 **Second screening:** Screen Main text for phenotypes - link every phenotype to the corresponding HPO-id, Confidence and Patient-Id
 
-#### 1.2.2 Tables
+#### 1.3.2 Tables
 **Binary column recognition:** Recognize phenotypes in columns and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes') 
 
 **Row screening:** Recognize phenotypes described in the rows 

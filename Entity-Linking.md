@@ -1,5 +1,7 @@
+# Difficulty with Entity linking
 The current literature presents a variety of tools to perform entity linking. However, most of these tools are designed for screening electronical health records/ patient dossiers rather than case studies. While these tools can recognize negated phenotypes and family members, these tools are not designed to differentiate between patients within a narrative!
 
+## Contextual properties
 Which is why we built a custom entity linking tool. We leveraged spacy, Negex & intergrated some functions from clinphen to 
 Many contextual properties were gathered for each phenotype (d_pheno) to ensure a trusthworthy prediction, see parameters below: 
 - negated = wheter or not phenotype is negated (as inferred by Negex & spacy)
@@ -11,6 +13,7 @@ Additionally, we have two contextual parameters for patients (d_patient_ids):
 - section = section in case study where phenotype is found (e.g. introduction, results, references)
 - is_title = indicates whether or not the patient name / identifier can lay claim on an entire paragraph by being mentioned in a header.
 
+## Future improvements
 Ideas to improve the process:
 - Utilize the trigger words / flags as criteria
 - Grant more power to patient identifier if it is found in paragraph (in_title parameter)

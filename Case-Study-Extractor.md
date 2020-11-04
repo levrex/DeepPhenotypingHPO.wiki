@@ -33,8 +33,8 @@
 
 #### 1.3.2 Tables
 **Transposed Table recognition:** Identify structure of the table. There are two accepted formats: 
-1. Patients mapped horizontally in the header as independent columns and phenotypes as rows
-2. Or completely transposed with patients organized in a single patient identifier column and phenotypes as columns 
+1. Patients mapped horizontally in the header as independent columns and phenotypes on the rows
+2. Or completely transposed with patients organized in a single patient identifier column, with phenotypes featured on remaining columns
 
 **Binary column/row recognition:** Recognize phenotypes in the column or row name and infer HPO based on presence as implied by a boolean value (e.g. 'True', '1' or 'yes') 
 

@@ -1,0 +1,6 @@
+## 1. Phenopposites
+
+Improve semantic similarity matching to ensure that phenotypes like small liver & enlarged liver are not considered to be similar (even though they are close in the tree): https://github.com/drseb/phenopposites 
+
+## 2. Entity Linking
+Visit the entity linking page for more information

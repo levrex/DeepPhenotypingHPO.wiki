@@ -1,6 +1,6 @@
 ## 1. Case study pipeline
 
-### 1.1 Scrape Case Study
+### 1.1 Scrape Case Study (_scrapeCaseStudy()_)
 **1. Provide Link** - User can provide a link to the article and employ the _scrapingCaseStudy()_ function
 
 **2. Provide HTML** - User can download webpage with CTRL+S (select option to only download the raw HTML) and supply it to the _scrapingCaseStudyHTML()_ function
@@ -24,12 +24,14 @@
 
 ***
 
-### 1.3 Screen Case Study
+### 1.3 Screen Case Study 
 
 #### 1.3.1 Main Text 
 **First screening:** Highlight the phenotypic rich regions 
+- Function: _screenCaseStudy()_
 
 **Second screening:** Screen Main text for phenotypes - link every phenotype to the corresponding HPO-id, Confidence and Patient-Id
+- Function: _phenotypeCaseStudy()_
 
 #### 1.3.2 Tables
 **Transposed Table recognition:** Identify structure of the table. The two accepted formats are polar opposites: 
@@ -43,8 +45,10 @@
 **Patient Identifier recognition:** Recognize the patient identifier column, to link the phenotypes to the correct patient 
 
 ***
-
-### 1.3 Output
+### 1.4 Annotating Case Study
+ToDo: describe entity linking
+ 
+### 1.5 Output
 ![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)
 The figure above depicts the output after performing a case study extraction. The results of each step are saved seperately.
 

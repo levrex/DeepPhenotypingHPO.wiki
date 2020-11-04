@@ -32,9 +32,13 @@
 **Second screening:** Screen Main text for phenotypes - link every phenotype to the corresponding HPO-id, Confidence and Patient-Id
 
 #### 1.3.2 Tables
-**Binary column recognition:** Recognize phenotypes in columns and infer HPO based on presence as indicated by a boolean value (e.g. 'True', '1' or 'yes') 
+**Transposed Table recognition:** Identify structure of the table. There are two accepted formats: 
+1. Patients mapped horizontally in the header as independent columns and phenotypes as rows
+2. Or completely transposed with patients organized in a single patient identifier column and phenotypes as columns 
 
-**Row screening:** Recognize phenotypes described in the rows 
+**Binary column/row recognition:** Recognize phenotypes in the column or row name and infer HPO based on presence as implied by a boolean value (e.g. 'True', '1' or 'yes') 
+
+**Explicit screening:** Recognize phenotypes described explicitly in the rows and/ or columns
 
 **Patient Identifier recognition:** Recognize the patient identifier column, to link the phenotypes to the correct patient 
 

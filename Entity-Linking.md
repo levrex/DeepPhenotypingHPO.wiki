@@ -15,5 +15,6 @@ Additionally, we have two contextual parameters for patients (d_patient_ids):
 
 ## Future improvements
 Ideas to improve the process:
+- Provide termination triggers (to terminate the streak of a patient's influence)
 - Utilize the trigger words / flags as criteria
 - Grant more power to patient identifier if it is found in paragraph (in_title parameter)

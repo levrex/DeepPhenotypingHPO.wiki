@@ -47,6 +47,9 @@
 ***
 ### 1.4 Annotating Case Study
 ToDo: describe entity linking
+
+#### Normalization: recognize duplicate patients
+Function _merge_duplicate_keys()_ recognizes and removes duplicates, by summarizing the phenotypic profile and assigning it to a single patient.
  
 ### 1.5 Output
 ![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)

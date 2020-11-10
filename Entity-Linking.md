@@ -13,6 +13,15 @@ Additionally, we have two contextual parameters for patients (d_patient_ids):
 - section = section in case study where phenotype is found (e.g. introduction, results, references)
 - is_title = indicates whether or not the patient name / identifier can lay claim on an entire paragraph by being mentioned in a header.
 
+## Current Implementation
+For the current implementation it is important to establish the following concepts:
+1. Pro-flags : Patients are identified with a so called pat flag (e.g. individual, patient, proband) followed by a number or tag (#/@)
+- Patients claim the proceeding neighbourhood within the clinical narrative as their territory  
+- Once a pro-flag is identified the dominant patient rapidly colonizes the narrative, until an anti-flag breaks its streak
+2. Anti-flags : Recognize triggers that deviate from the previous described patient
+
+The patients are linked with the following function: _mass_flagging()_
+
 ## Future improvements
 Ideas to improve the process:
 - Provide termination triggers (to terminate the streak of a patient's influence)

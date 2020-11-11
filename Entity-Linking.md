@@ -18,7 +18,11 @@ For the current implementation it is important to establish the following concep
 1. Pro-flags : Patients are identified with a so called pat flag (e.g. individual, patient, proband) followed by a number or tag (#/@)
 - Patients claim the proceeding neighbourhood within the clinical narrative as their territory  
 - Once a pro-flag is identified the dominant patient rapidly colonizes the narrative, until an anti-flag breaks its streak
-2. Anti-flags : Recognize triggers that deviate from the previous described patient
+2. Anti-flags : Triggers that disrupt the 'reign' of the previously intercepted entity:
+- family flags : the narrative switches its focus to phenotypes of family members rather than the patient 
+- hypothetical flags : the narrative starts hypothesizing, any phenotypes found here should not contribute to the profile building (these are frequently found in the discussion section)
+- newline ('\n') : indicates the start of a new paragraph
+
 
 The patients are linked with the following function: _mass_flagging()_
 

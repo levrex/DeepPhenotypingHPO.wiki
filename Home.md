@@ -12,5 +12,7 @@ One major advantage of Deep Phenotyping is that it utilizes information that is 
 ## Literature
 The hypothesis that similarities in phenotypes suggest a shared pathophysiology was explored in a paper by [Haijes et al.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7383723/) in 2020.
 
+Prioritization - To uncover the causative genes we used an established method called [PHRANK](https://www-nature-com.proxy.library.uu.nl/articles/s41436-018-0072-y). The code for this project is available at: https://bitbucket.org/bejerano/phrank/src/master/ 
+
 ## Viability of deep phenotyping
 ToDo

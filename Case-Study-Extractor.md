@@ -46,7 +46,11 @@
 
 ***
 ### 1.4 Annotating Case Study
-ToDo: describe entity linking
+**Entity Linking:** Phenotypes are linked to the patients described in the case study. There currently exist two ways to identify the entities in the text: 
+1. Unsupervised rulebased : The tool automatically defines the individuals in the text based on rules that were constructed on a selection of case studies.
+2. Supervised : The user can provide a list of entities, this often results in more accurate phenotypic profiles  
+
+**Building Phenotypic Profiles:** Once the tool is finished annotating it returns a table with the phenotypic profiles per patient. This standardized format can directly be supplied to the Deep Phenotyping tool.
 
 #### Normalization: recognize duplicate patients
 Function _merge_duplicate_keys()_ recognizes and removes duplicates, by summarizing the phenotypic profile and assigning it to a single patient.

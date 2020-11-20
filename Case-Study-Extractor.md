@@ -54,7 +54,8 @@
 
 #### Normalization: recognize duplicate patients
 Function _merge_duplicate_keys()_ recognizes and removes duplicates, by summarizing the phenotypic profile and assigning it to a single patient.
- 
+
+***
 ### 1.5 Output
 ![Phenotool folder structure](https://raw.githubusercontent.com/levrex/DeepPhenotypingHPO/master/wiki/PhenotoolFolderStructure.png)
 The figure above depicts the output after performing a case study extraction. The results of each step are saved seperately.

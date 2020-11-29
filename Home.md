@@ -18,4 +18,6 @@ Prioritization - To uncover the causative genes we used an established method ca
 ToDo
 
 ## File details
-toDo
+* `DeepPhenotyping.py`: Python script that stores all the major functions for Case Study Extractor and Deep Phenotyping
+
+Expand list

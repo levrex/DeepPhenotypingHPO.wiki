@@ -19,5 +19,6 @@ ToDo
 
 ## File details
 * `DeepPhenotyping.py`: Python script that stores all the major functions for Case Study Extractor and Deep Phenotyping
+* `PhenoTool/results/*`: Case studies processed by the Case Study Extractor 
 
-Expand list
+toDo: Expand list

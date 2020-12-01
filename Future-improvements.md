@@ -7,3 +7,6 @@ In addition to titles. Keep track of other elements like: Quotations, Italicizat
 
 ## 3. Entity Linking
 Visit the entity linking page for more information
+
+## 4. Network construction
+Build a network rather than using clustering. (In literature network Network construction has seen major improvements)

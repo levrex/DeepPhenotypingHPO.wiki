@@ -5,7 +5,7 @@
 
 **2. Provide HTML** - User can download webpage with CTRL+S (select option to only download the raw HTML) and supply it to the _scrapingCaseStudyHTML()_ function
 
-**3. Provide Login details + Link** - User can provide link + login details (to library) to gain access to papers behind a paywall with the _scrapingCaseStudyLOGIN()_ function
+**3. Provide Link and Log-in details** - User can provide login details (to library) to gain access to papers behind a paywall with the _scrapingCaseStudyLOGIN()_ function
 
 ***
 

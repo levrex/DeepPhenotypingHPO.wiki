@@ -1,3 +1,8 @@
+# Minor
+## 1. Stringent scraping
+Currently the webscraper/parser extracts everything it can find. It is very sensitive. For example, it regularly extracts more figures/tables than you are interested in. However, to ensure a universal scraping technique you should be careful when adjusting the screening process. You could also apply a filter afterwards that automatically deletes the fake images/tables (e.g. an icon image of 10kb is likely not an interesting figure). 
+
+# Major
 ## 1. Improve Prioritization
 One of the criticisms raised against phenotype standardization with HPO is that is not very precise. For example, Interstitial lung disease (ILD) in pediatric children maps to the generic concept Interstitial pulmonary abnormality (HP:0006530) even though infantile ILD is very rare and wholly different from that in adults.  
 

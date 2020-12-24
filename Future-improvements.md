@@ -16,7 +16,7 @@ In addition to titles. Keep track of other elements like: Quotations, Italicizat
 Combine the different HPO-screening tools (PhenoTools) into an ensemble with majority voting
 
 ## 5. Entity Linking
-Visit the entity linking page for more information on how to improve
+Visit the [entity linking](https://github.com/levrex/DeepPhenotypingHPO/wiki/Entity-Linking#current-implementation) page for more information on how to improve 
 
 ## 6. Network construction
 Build a network rather than using clustering. (In literature network Network construction has seen major improvements)

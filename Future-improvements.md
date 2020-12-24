@@ -3,7 +3,7 @@ One of the criticisms raised against phenotype standardization with HPO is that 
 
 To address this issue we would suggest to complement the HPO-code by reporting a temporal property to account for the age of onset. Additionally, the severity should be reported as well to aid in providing useful insight.  
 
-Ideally, we would also like to weigh in for the phenotypes that are difficult to assess. For example: muscle weakness (difficult to assess) -> not taken into account during prioritisation
+Ideally, we would also like to weigh the phenotypes that are difficult to assess. For example: muscle weakness (difficult to assess) -> not taken into account during prioritisation
 
 ## 2. Phenopposites
 

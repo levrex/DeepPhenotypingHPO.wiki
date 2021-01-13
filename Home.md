@@ -25,4 +25,4 @@ Prioritization - To uncover the causative genes we used an established method ca
 * `PhenoTool/*`: Directory consisting of the different phenotools that were evaluated
 * `results/*`: Case studies processed by the Case Study Extractor 
 * `TSNE/*`: All interactive TSNE plots are stored here
-* `PCA/*`: All interactive TSNE plots are stored here
+* `PCA/*`: All interactive PCA plots are stored here

@@ -15,7 +15,6 @@ The hypothesis that similarities in phenotypes suggest a shared pathophysiology 
 Prioritization - To uncover the causative genes we used an established method called [PHRANK](https://www-nature-com.proxy.library.uu.nl/articles/s41436-018-0072-y). The code for this project is available at: https://bitbucket.org/bejerano/phrank/src/master/ 
 
 ## File details
-* `PCA/*`: All interactive TSNE plots are stored here
 * `HPO_clustering_Freq.ipynb`: Python notebook file with clustering steps divided into modules
 * `HPO extraction tool.ipynb`: Python notebook file with Case Study Extractor steps divided into modules
 * `Phrank.ipynb`: Python notebook file for Causative Gene Identification analysis with Phrank
@@ -26,3 +25,4 @@ Prioritization - To uncover the causative genes we used an established method ca
 * `PhenoTool/*`: Directory consisting of the different phenotools that were evaluated
 * `results/*`: Case studies processed by the Case Study Extractor 
 * `TSNE/*`: All interactive TSNE plots are stored here
+* `PCA/*`: All interactive TSNE plots are stored here

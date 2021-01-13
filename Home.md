@@ -14,11 +14,17 @@ The hypothesis that similarities in phenotypes suggest a shared pathophysiology 
 
 Prioritization - To uncover the causative genes we used an established method called [PHRANK](https://www-nature-com.proxy.library.uu.nl/articles/s41436-018-0072-y). The code for this project is available at: https://bitbucket.org/bejerano/phrank/src/master/ 
 
-## Viability of deep phenotyping
-ToDo
-
 ## File details
-* `DeepPhenotyping.py`: Python script that stores all the major functions for Case Study Extractor and Deep Phenotyping
-* `PhenoTool/results/*`: Case studies processed by the Case Study Extractor 
+* `CaseStudyExtractor.py`: Python script for the commandline runs Case Study Extractor pipeline
+* `DeepPhenotyping.py`: Python script for the commandline runs Case Study Extractor pipeline
+* `DeepPhenotyping_functions.py`: Python script that stores all the major functions for Case Study Extractor and Deep Phenotyping
+* `PhenoTool/*`: Directory consisting of the different phenotools that were evaluated
+* `results/*`: Case studies processed by the Case Study Extractor 
+* `TSNE/*`: All interactive TSNE plots are stored here
+* `PCA/*`: All interactive TSNE plots are stored here
+* `HPO_clustering_Freq.ipynb`: Python notebook file with clustering steps divided into modules
+* `HPO extraction tool.ipynb`: Python notebook file with Case Study Extractor steps divided into modules
+* `Phrank.ipynb`: Python notebook file for Causative Gene Identification analysis with Phrank
+
 
 toDo: Expand list
